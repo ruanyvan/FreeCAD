@@ -41,7 +41,7 @@
 
 namespace
 {
-bool g_auto = false;  // auto 模式：跳过人工停顿
+bool g_auto = true;  // auto 模式：跳过人工停顿
 
 void pause(const char* hint)
 {
